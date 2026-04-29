@@ -163,5 +163,4 @@ jupyter notebook
 
 ## 👨‍💻 Author
 
-Your Name
 Khushi Gupta
