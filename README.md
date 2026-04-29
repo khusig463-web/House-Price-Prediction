@@ -1,7 +1,7 @@
 # House-Price-Prediction
-# 🏠 House Price Prediction (Machine Learning Project)
+# House Price Prediction (Machine Learning Project)
 
-## 📌 Overview
+##  Overview
 
 This project builds a **regression model** to predict house prices using housing dataset features such as area, bedrooms, location, and other attributes.
 
@@ -14,10 +14,10 @@ The focus is on:
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 Dataset used:
-👉 https://www.kaggle.com/datasets/bhanupratapbiswas/house-price-prediction
+ https://www.kaggle.com/datasets/bhanupratapbiswas/house-price-prediction
 
 The dataset contains:
 
@@ -27,9 +27,9 @@ The dataset contains:
 
 ---
 
-## ⚙️ Project Workflow
+## Project Workflow
 
-### 🔹 1. Data Preprocessing
+### 1. Data Preprocessing
 
 * Removed irrelevant columns (`street`, `country`)
 * Converted `date` into `year` and `month`
@@ -39,7 +39,7 @@ The dataset contains:
 
 ---
 
-### 🔹 2. Feature Engineering
+###  2. Feature Engineering
 
 * Extracted time-based features
 * Converted renovation info into binary
@@ -47,7 +47,7 @@ The dataset contains:
 
 ---
 
-### 🔹 3. Models Used
+###  3. Models Used
 
 * Linear Regression
 * Random Forest Regressor
@@ -55,14 +55,14 @@ The dataset contains:
 
 ---
 
-### 🔹 4. Evaluation Metrics
+### 4. Evaluation Metrics
 
 * RMSE (Root Mean Squared Error)
 * MAE (Mean Absolute Error)
 
 ---
 
-### 🔹 5. Results
+### 5. Results
 
 * Ensemble models performed better than Linear Regression
 * Random Forest / Gradient Boosting gave lowest error
@@ -70,7 +70,7 @@ The dataset contains:
 
 ---
 
-## 📊 Visualizations
+## Visualizations
 
 * Price distribution
 * Correlation heatmap
@@ -79,7 +79,7 @@ The dataset contains:
 
 ---
 
-## 💾 Model Saving
+## Model Saving
 
 The trained model is saved as:
 
@@ -89,7 +89,7 @@ house_price_model.pkl
 
 ---
 
-## 🔮 How to Run Prediction
+##  How to Run Prediction
 
 ```python
 import joblib
@@ -110,7 +110,7 @@ print(np.expm1(prediction))
 
 ---
 
-## ▶️ How to Run the Project
+##  How to Run the Project
 
 1. Clone repository:
 
@@ -132,7 +132,7 @@ jupyter notebook
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── data/
@@ -145,7 +145,7 @@ jupyter notebook
 
 ---
 
-## 🧠 Conclusion
+## Conclusion
 
 * Feature engineering significantly improves performance
 * Ensemble models outperform linear models
@@ -153,7 +153,7 @@ jupyter notebook
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 * Hyperparameter tuning (GridSearchCV)
 * Use advanced models (XGBoost, LightGBM)
@@ -161,6 +161,6 @@ jupyter notebook
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Khushi Gupta
